@@ -1,0 +1,83 @@
+[
+  {
+    "waferId": "W001",
+    "lotId": "LOT123",
+    "device": "DRAM",
+    "stage": "Final",
+    "defects": [
+      { "x": 45.2, "y": -30.5, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": -20.1, "y": 55.3, "defectType": "Particle", "severity": "MED" },
+      { "x": 10.5, "y": -15.2, "defectType": "Stain", "severity": "LOW" },
+      { "x": -50.3, "y": -40.1, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": 30.2, "y": 25.8, "defectType": "Particle", "severity": "MED" },
+      { "x": -10.5, "y": 45.2, "defectType": "Void", "severity": "HIGH" },
+      { "x": 60.1, "y": -20.3, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": -35.2, "y": 10.5, "defectType": "Particle", "severity": "LOW" },
+      { "x": 15.8, "y": -50.2, "defectType": "Stain", "severity": "MED" },
+      { "x": -45.1, "y": -10.8, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": 25.3, "y": 40.1, "defectType": "Void", "severity": "HIGH" },
+      { "x": -15.2, "y": -35.5, "defectType": "Particle", "severity": "HIGH" },
+      { "x": 50.5, "y": 15.2, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": -25.8, "y": 30.3, "defectType": "Stain", "severity": "MED" },
+      { "x": 5.2, "y": -45.1, "defectType": "Particle", "severity": "HIGH" }
+    ]
+  },
+  {
+    "waferId": "W002",
+    "lotId": "LOT123",
+    "device": "DRAM",
+    "stage": "Final",
+    "defects": [
+      { "x": 20.5, "y": 30.2, "defectType": "Particle", "severity": "LOW" },
+      { "x": -40.3, "y": -25.1, "defectType": "Stain", "severity": "MED" },
+      { "x": 55.1, "y": -10.5, "defectType": "Scratch", "severity": "LOW" },
+      { "x": -15.2, "y": 50.3, "defectType": "Particle", "severity": "LOW" },
+      { "x": 35.8, "y": -35.2, "defectType": "Void", "severity": "MED" }
+    ]
+  },
+  {
+    "waferId": "W003",
+    "lotId": "LOT124",
+    "device": "NAND",
+    "stage": "Intermediate",
+    "defects": [
+      { "x": -30.2, "y": 40.5, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": 45.1, "y": -20.3, "defectType": "Particle", "severity": "HIGH" },
+      { "x": -10.5, "y": -45.2, "defectType": "Stain", "severity": "MED" },
+      { "x": 25.3, "y": 35.1, "defectType": "Void", "severity": "HIGH" },
+      { "x": -50.2, "y": 15.8, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": 10.1, "y": -30.5, "defectType": "Particle", "severity": "HIGH" },
+      { "x": -35.8, "y": -15.2, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": 40.5, "y": 20.3, "defectType": "Stain", "severity": "MED" },
+      { "x": -20.1, "y": 50.2, "defectType": "Void", "severity": "HIGH" },
+      { "x": 55.3, "y": -40.1, "defectType": "Particle", "severity": "HIGH" },
+      { "x": -5.2, "y": 25.8, "defectType": "Scratch", "severity": "HIGH" },
+      { "x": 30.5, "y": -50.3, "defectType": "Stain", "severity": "HIGH" }
+    ]
+  },
+  {
+    "waferId": "W004",
+    "lotId": "LOT124",
+    "device": "NAND",
+    "stage": "Final",
+    "defects": [
+      { "x": 15.2, "y": 20.5, "defectType": "Particle", "severity": "LOW" },
+      { "x": -25.3, "y": -30.1, "defectType": "Stain", "severity": "LOW" },
+      { "x": 40.1, "y": -15.2, "defectType": "Scratch", "severity": "MED" }
+    ]
+  },
+  {
+    "waferId": "W005",
+    "lotId": "LOT125",
+    "device": "Logic",
+    "stage": "Initial",
+    "defects": [
+      { "x": -40.5, "y": 35.2, "defectType": "Scratch", "severity": "MED" },
+      { "x": 30.2, "y": -25.1, "defectType": "Particle", "severity": "MED" },
+      { "x": -15.1, "y": -40.3, "defectType": "Void", "severity": "HIGH" },
+      { "x": 50.3, "y": 10.5, "defectType": "Stain", "severity": "LOW" },
+      { "x": -30.2, "y": 45.1, "defectType": "Particle", "severity": "MED" },
+      { "x": 20.5, "y": -35.2, "defectType": "Scratch", "severity": "MED" }
+    ]
+  }
+]
